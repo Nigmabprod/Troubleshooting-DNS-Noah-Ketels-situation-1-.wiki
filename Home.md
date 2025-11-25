@@ -16,6 +16,8 @@ Le poste **Direction** signale un problème de navigation Web :
 * Le **ping vers 8.8.8.8** fonctionne.
 * Le **ping vers [www.google.com]** échoue systématiquement.
 
+<img width="1311" height="486" alt="Capture d’écran 2025-11-25 161817" src="https://github.com/user-attachments/assets/a6b683e8-b945-432c-a88a-4f8600caa790" />
+
 Le dernier changement effectué concernait la configuration du **serveur DNS résolveur**.
 
 ### Reproduction du bug
