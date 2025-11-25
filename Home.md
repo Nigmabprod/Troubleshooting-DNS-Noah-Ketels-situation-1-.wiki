@@ -14,7 +14,7 @@ Le poste **Direction** signale un problème de navigation Web :
 
 * Le **DHCP fonctionne** (adresse IP correctement attribuée).
 * Le **ping vers 8.8.8.8** fonctionne.
-* Le **ping vers [[www.google.com](http://www.google.com/)](http://www.google.com)** échoue systématiquement.
+* Le **ping vers [www.google.com]** échoue systématiquement.
 
 Le dernier changement effectué concernait la configuration du **serveur DNS résolveur**.
 
