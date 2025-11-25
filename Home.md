@@ -16,8 +16,6 @@ Le poste **Direction** signale un problème de navigation Web :
 * Le **ping vers 8.8.8.8** fonctionne.
 * Le **ping vers [www.google.com]** échoue systématiquement.
 
-<img width="1311" height="486" alt="Capture d’écran 2025-11-25 161817" src="https://github.com/user-attachments/assets/a6b683e8-b945-432c-a88a-4f8600caa790" />
-
 Le dernier changement effectué concernait la configuration du **serveur DNS résolveur**.
 
 ### Reproduction du bug
@@ -41,7 +39,7 @@ Pour reproduire le problème sur la topologie GNS3 :
 
 La capture Wireshark ci-dessous (fournie) illustre que **toutes les requêtes DNS retournent “Refused”** :
 
-![Wireshark](attachment:/mnt/data/Capture d’écran 2025-11-25 161817.png)
+<img width="1311" height="486" alt="Capture d’écran 2025-11-25 161817" src="https://github.com/user-attachments/assets/a6b683e8-b945-432c-a88a-4f8600caa790" />
 
 ---
 
@@ -87,9 +85,6 @@ dig @192.168.0.2 www.google.com
 ```
 
 Dans notre cas, au début du troubleshooting, **aucune réponse valide n’était reçue**.
-La capture Wireshark confirme que le serveur renvoyait **REFUSED**.
-
-![Refused](attachment:/mnt/data/Capture d’écran 2025-11-25 161817.png)
 
 ---
 
@@ -106,7 +101,8 @@ Or, le réseau utilisé dans la topologie est **192.168.0.0/24**.
 
 La capture ci-dessous montre la correction :
 
-![named.conf](attachment:/mnt/data/Capture d’écran 2025-11-25 163041.png)
+<img width="842" height="391" alt="Capture d’écran 2025-11-25 163041" src="https://github.com/user-attachments/assets/d4e411ff-ebce-44de-b725-21a4fea3734d" />
+
 
 Après modification :
 
@@ -155,7 +151,8 @@ ping [www.google.com](http://www.google.com/)
 
 Résultat après correction :
 
-![Ping OK](attachment:/mnt/data/Capture d’écran 2025-11-25 162825.png)
+<img width="841" height="612" alt="Capture d’écran 2025-11-25 162825" src="https://github.com/user-attachments/assets/59ab7f0e-4211-411b-9ea2-d25109815c68" />
+
 
 Le nom de domaine **[www.google.com](http://www.google.com)** est désormais résolu et les paquets ICMP atteignent leur destination.
 
