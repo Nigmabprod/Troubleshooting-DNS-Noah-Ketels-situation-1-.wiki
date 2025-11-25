@@ -173,7 +173,7 @@ ping www.google.com
 
 → **Succès :** le ping fonctionne, preuve que la résolution DNS est corrigée.
 
-✔️ Conclusion
+Conclusion :
 
 Le dysfonctionnement provenait d’une **erreur de configuration dans BIND** :
 la directive `allow-recursion` ne contenait pas la plage réseau correcte.
