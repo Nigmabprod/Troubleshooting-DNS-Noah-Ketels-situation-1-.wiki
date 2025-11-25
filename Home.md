@@ -116,14 +116,14 @@ Le résolveur autorise enfin les clients internes à poser des requêtes.
 
 ---
 
-## 3. Identification du problème
+## 3. Identification et description du problème
 
 ### Résumé des observations :
 
-* 🌐 **La connectivité IP fonctionne** (ping 8.8.8.8 OK).
-* 📡 **DHCP fonctionne** correctement.
-* ❌ **DNS échoue** et les requêtes DNS reçoivent la réponse **REFUSED**.
-* 🔍 Dans le fichier `named.conf`, l’IP autorisée pour la récursion est **192.168.1.0/24**, ce qui ne correspond pas au réseau utilisé (192.168.0.0/24).
+* **La connectivité IP fonctionne** (ping 8.8.8.8 OK).
+* **DHCP fonctionne** correctement.
+* **DNS échoue** et les requêtes DNS reçoivent la réponse **REFUSED**.
+* Dans le fichier `named.conf`, l’IP autorisée pour la récursion est **192.168.1.0/24**, ce qui ne correspond pas au réseau utilisé (192.168.0.0/24).
 
 ### **Conclusion :**
 
@@ -131,7 +131,7 @@ Le résolveur BIND refusait toutes les requêtes DNS provenant des clients, car 
 
 ---
 
-## 4. Solution appliquée
+## 4. Proposition de solution
 
 ### Étapes correctives
 
