@@ -1,8 +1,8 @@
 # Troubleshooting DNS (situation 1)
 
-**Auteur : Noah Ketels**
-**Date : 25 novembre 2025**
-**Usage d’IAG : uniquement pour la rédaction du rapport**
+* **Auteur : Noah Ketels**
+* **Date : 25 novembre 2025**
+* **Usage d’IAG : uniquement pour la rédaction du rapport**
 
 ---
 
